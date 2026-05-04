@@ -1,0 +1,14 @@
+{
+  "name": "AceQuiz KG - School Portal",
+  "description": "A clean, modern online MCQ quiz system for KG schools. Simplified for students and teachers with a professional white-first design.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI-powered exam generation",
+    "Real-time monitoring",
+    "Multi-role dashboards",
+    "Advanced anti-cheat system"
+  ]
+}
